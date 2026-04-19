@@ -1,0 +1,478 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "keywords": ["battery", "batteries", "aa", "aaa", "alkaline", "lithium", "button cell"],
+      "name": "Batteries",
+      "category": "hazardous",
+      "icon": "⚡",
+      "instructions": "Never throw batteries in regular trash. Take them to designated battery drop-off points at electronics stores or municipal collection centers.",
+      "warning": "Batteries contain toxic chemicals that can leach into soil and water. Improper disposal is illegal in many areas.",
+      "tips": "Many supermarkets and electronics retailers have free battery collection bins near the entrance."
+    },
+    {
+      "id": 2,
+      "keywords": ["glass", "bottle", "jar", "wine bottle", "glass jar", "beer bottle", "glass cup"],
+      "name": "Glass",
+      "category": "recycle",
+      "icon": "🍾",
+      "instructions": "Rinse glass containers and place them in your recycling bin. Remove lids and caps (recycle separately).",
+      "warning": null,
+      "tips": "Broken glass should be wrapped in newspaper and placed in general waste to protect sanitation workers."
+    },
+    {
+      "id": 3,
+      "keywords": ["plastic bag", "shopping bag", "carrier bag", "polythene bag", "poly bag"],
+      "name": "Plastic Bags",
+      "category": "special",
+      "icon": "🛍️",
+      "instructions": "Do NOT place plastic bags in your curbside recycling bin — they jam sorting machinery. Return them to supermarket collection points.",
+      "warning": "Plastic bags clog recycling machinery and contaminate recycling loads.",
+      "tips": "Switch to reusable tote bags to eliminate this problem entirely."
+    },
+    {
+      "id": 4,
+      "keywords": ["food waste", "food scraps", "leftovers", "vegetable peels", "fruit peels", "banana peel", "coffee grounds", "tea bags", "eggshell"],
+      "name": "Food Waste",
+      "category": "compost",
+      "icon": "🥦",
+      "instructions": "Place in your green/brown compost bin or home compost heap. Fruit, vegetables, coffee grounds, eggshells, and tea bags are all compostable.",
+      "warning": null,
+      "tips": "Avoid composting meat, fish, or dairy in home compost bins — use council food waste collections instead."
+    },
+    {
+      "id": 5,
+      "keywords": ["paint", "house paint", "spray paint", "paint can", "oil paint", "latex paint"],
+      "name": "Paint",
+      "category": "hazardous",
+      "icon": "🎨",
+      "instructions": "Take unused paint to a household hazardous waste (HHW) facility. Dried latex paint can go in general trash. Never pour paint down the drain.",
+      "warning": "Paint (especially oil-based) contains harmful solvents and heavy metals.",
+      "tips": "Donate leftover paint to community projects or paint reuse programs."
+    },
+    {
+      "id": 6,
+      "keywords": ["newspaper", "paper", "cardboard", "magazine", "notebook", "office paper", "book", "flyer", "junk mail"],
+      "name": "Paper & Cardboard",
+      "category": "recycle",
+      "icon": "📰",
+      "instructions": "Flatten cardboard boxes and place in your recycling bin. Keep paper dry — wet paper cannot be recycled.",
+      "warning": null,
+      "tips": "Remove any plastic packaging from cardboard before recycling."
+    },
+    {
+      "id": 7,
+      "keywords": ["phone", "mobile phone", "smartphone", "iphone", "android", "old phone", "cell phone"],
+      "name": "Mobile Phone",
+      "category": "ewaste",
+      "icon": "📱",
+      "instructions": "Take old phones to an e-waste center, electronics retailer take-back program, or certified e-waste recycler. Wipe your data first!",
+      "warning": "Phones contain lithium batteries and precious metals — never place in regular trash.",
+      "tips": "Many manufacturers offer trade-in programs. Consider donating working phones to charities."
+    },
+    {
+      "id": 8,
+      "keywords": ["laptop", "computer", "desktop", "pc", "mac", "macbook", "monitor", "screen", "keyboard", "mouse"],
+      "name": "Computers & Laptops",
+      "category": "ewaste",
+      "icon": "💻",
+      "instructions": "Drop off at an e-waste collection center. Wipe all personal data before disposal. Many brands offer free recycling programs.",
+      "warning": "Computers contain lead, mercury, and cadmium — illegal to landfill in most jurisdictions.",
+      "tips": "Donate working computers to schools or nonprofit organizations in your area."
+    },
+    {
+      "id": 9,
+      "keywords": ["yogurt cup", "yogurt", "plastic tub", "plastic container", "takeaway container", "food container"],
+      "name": "Yogurt Cups & Plastic Containers",
+      "category": "recycle",
+      "icon": "🥛",
+      "instructions": "Rinse out and place in recycling. Check the recycling number on the bottom — #1, #2, and #5 are widely accepted.",
+      "warning": null,
+      "tips": "A quick rinse is enough — containers don't need to be perfectly clean, just food-residue free."
+    },
+    {
+      "id": 10,
+      "keywords": ["chemical", "solvent", "pesticide", "herbicide", "weed killer", "bleach", "ammonia", "cleaning chemical"],
+      "name": "Household Chemicals",
+      "category": "hazardous",
+      "icon": "☠️",
+      "instructions": "Take to a Household Hazardous Waste (HHW) facility. NEVER pour down drains or into the ground.",
+      "warning": "Improper disposal of chemicals is a serious environmental and legal offence.",
+      "tips": "Use up products fully before disposal, or share unused quantities with neighbors."
+    },
+    {
+      "id": 11,
+      "keywords": ["tin can", "metal can", "aluminum can", "soup can", "food tin", "beverage can", "soda can"],
+      "name": "Metal Cans",
+      "category": "recycle",
+      "icon": "🥫",
+      "instructions": "Rinse and place in recycling bin. You don't need to remove labels — they burn off during recycling.",
+      "warning": null,
+      "tips": "Crush cans to save space in your recycling bin."
+    },
+    {
+      "id": 12,
+      "keywords": ["television", "tv", "flat screen", "lcd", "plasma tv", "old tv", "crt"],
+      "name": "Television",
+      "category": "ewaste",
+      "icon": "📺",
+      "instructions": "Take to an e-waste drop-off center or arrange a special council collection. Never place in general trash.",
+      "warning": "CRT TVs contain lead and mercury. Flat screens contain mercury in backlights.",
+      "tips": "Check if local charities accept working TVs before recycling."
+    },
+    {
+      "id": 13,
+      "keywords": ["light bulb", "bulb", "cfl", "led bulb", "fluorescent", "tube light", "halogen"],
+      "name": "Light Bulbs",
+      "category": "special",
+      "icon": "💡",
+      "instructions": "CFL and fluorescent bulbs must go to HHW or bulb recycling centers (they contain mercury). LED and incandescent bulbs go in general waste.",
+      "warning": "CFL bulbs contain mercury — wrap carefully if broken and dispose at HHW facility.",
+      "tips": "Switch to LEDs — they last 25x longer and use 75% less energy."
+    },
+    {
+      "id": 14,
+      "keywords": ["clothing", "clothes", "shirt", "jeans", "shoes", "sneakers", "dress", "jacket", "coat", "fabric"],
+      "name": "Clothing & Fabric",
+      "category": "donate",
+      "icon": "👕",
+      "instructions": "Donate wearable items to charity shops or clothing bins. Torn or unusable textiles can go to fabric recycling points.",
+      "warning": null,
+      "tips": "Even worn-out clothing can be recycled into insulation or cleaning rags — never landfill textiles."
+    },
+    {
+      "id": 15,
+      "keywords": ["furniture", "chair", "sofa", "couch", "table", "desk", "bed", "mattress", "wardrobe"],
+      "name": "Furniture",
+      "category": "donate",
+      "icon": "🪑",
+      "instructions": "Donate usable furniture to charity shops, Freecycle, or Facebook Marketplace. Book a bulky waste collection for items that can't be donated.",
+      "warning": null,
+      "tips": "Mattresses require special recycling — contact your council for a bulky waste collection."
+    },
+    {
+      "id": 16,
+      "keywords": ["medicine", "medication", "pills", "tablets", "prescription", "drugs", "expired medicine"],
+      "name": "Medicines & Drugs",
+      "category": "hazardous",
+      "icon": "💊",
+      "instructions": "Return unused or expired medications to a pharmacy for safe disposal. Never flush down the toilet or throw in the trash.",
+      "warning": "Medications that enter waterways cause serious ecological damage and antibiotic resistance.",
+      "tips": "Most pharmacies accept returned medications free of charge — no prescription needed."
+    },
+    {
+      "id": 17,
+      "keywords": ["plastic bottle", "water bottle", "soda bottle", "juice bottle", "PET bottle"],
+      "name": "Plastic Bottles",
+      "category": "recycle",
+      "icon": "🍶",
+      "instructions": "Rinse and place in recycling bin. Remove caps (recycle separately or leave on — check local rules). Crush to save space.",
+      "warning": null,
+      "tips": "Switch to a reusable water bottle to eliminate single-use plastic."
+    },
+    {
+      "id": 18,
+      "keywords": ["oil", "cooking oil", "motor oil", "engine oil", "vegetable oil", "frying oil"],
+      "name": "Cooking / Motor Oil",
+      "category": "hazardous",
+      "icon": "🛢️",
+      "instructions": "Cooking oil: let cool, pour into a sealed container, and take to a recycling center. Motor oil: take to an auto parts store or HHW facility. Never pour down drains.",
+      "warning": "One liter of oil can contaminate 1 million liters of water.",
+      "tips": "Many biodiesel producers accept used cooking oil — search for local collections."
+    },
+    {
+      "id": 19,
+      "keywords": ["garden waste", "leaves", "grass clippings", "branches", "hedge clippings", "lawn", "pruning"],
+      "name": "Garden Waste",
+      "category": "compost",
+      "icon": "🌿",
+      "instructions": "Use your green garden waste bin, home compost heap, or take to a green waste recycling center.",
+      "warning": null,
+      "tips": "Grass clippings left on the lawn act as a natural fertilizer — no need to bag them."
+    },
+    {
+      "id": 20,
+      "keywords": ["styrofoam", "polystyrene", "foam cup", "packing peanuts", "foam tray", "expanded polystyrene"],
+      "name": "Styrofoam / Polystyrene",
+      "category": "landfill",
+      "icon": "📦",
+      "instructions": "Most curbside recyclers don't accept styrofoam. Place in general waste or find a specialist polystyrene recycler.",
+      "warning": "Styrofoam takes over 500 years to decompose in landfill.",
+      "tips": "Avoid buying products with polystyrene packaging when possible."
+    },
+    {
+      "id": 21,
+      "keywords": ["printer cartridge", "ink cartridge", "toner", "ink"],
+      "name": "Printer Cartridges",
+      "category": "special",
+      "icon": "🖨️",
+      "instructions": "Return to office supply stores (Staples, OfficeMax) or the manufacturer's take-back program. Some charities collect them for fundraising.",
+      "warning": null,
+      "tips": "Refill programs save money and reduce waste — ask your local print shop."
+    },
+    {
+      "id": 22,
+      "keywords": ["aerosol", "spray can", "deodorant", "hairspray", "air freshener"],
+      "name": "Aerosol Cans",
+      "category": "recycle",
+      "icon": "💨",
+      "instructions": "Fully empty the can before recycling. Empty steel/aluminum aerosols go in the recycling bin. Never puncture or crush aerosol cans.",
+      "warning": "Partially full aerosols are pressurized and should go to HHW facilities.",
+      "tips": "Check if the can is empty by shaking — if you hear liquid, it's not fully used."
+    },
+    {
+      "id": 23,
+      "keywords": ["cardboard box", "moving box", "pizza box", "cereal box"],
+      "name": "Cardboard Boxes",
+      "category": "recycle",
+      "icon": "📫",
+      "instructions": "Flatten all cardboard boxes before placing in the recycling bin. Remove plastic tape and polystyrene inserts.",
+      "warning": null,
+      "tips": "Greasy pizza boxes can't be recycled — tear off the clean top half and recycle that, compost or bin the greasy bottom."
+    },
+    {
+      "id": 24,
+      "keywords": ["bicycle", "bike", "scooter", "cycle"],
+      "name": "Bicycles & Scooters",
+      "category": "donate",
+      "icon": "🚲",
+      "instructions": "Donate working bikes to charities or bike co-ops. Non-working bikes can go to a scrap metal facility or bulky waste collection.",
+      "warning": null,
+      "tips": "Bike charities refurbish old bikes and donate them to people in need."
+    },
+    {
+      "id": 25,
+      "keywords": ["batteries car", "car battery", "vehicle battery", "lead acid"],
+      "name": "Car Batteries",
+      "category": "hazardous",
+      "icon": "🚗",
+      "instructions": "Return to an auto parts store, mechanic, or HHW facility. Many retailers offer free exchange when you buy a new battery.",
+      "warning": "Car batteries contain sulfuric acid and lead — extremely hazardous if improperly handled.",
+      "tips": "Auto parts stores are legally required to accept old car batteries in many regions."
+    },
+    {
+      "id": 26,
+      "keywords": ["newspaper", "flyer", "leaflet", "catalog", "brochure"],
+      "name": "Leaflets & Flyers",
+      "category": "recycle",
+      "icon": "📄",
+      "instructions": "Place in paper recycling bin. Remove any plastic windows or attachments first.",
+      "warning": null,
+      "tips": "Register with mail preference services to reduce unsolicited leaflets."
+    },
+    {
+      "id": 27,
+      "keywords": ["refrigerator", "fridge", "freezer", "washing machine", "dishwasher", "oven", "microwave", "appliance", "white goods"],
+      "name": "Large Appliances (White Goods)",
+      "category": "ewaste",
+      "icon": "🧊",
+      "instructions": "Arrange a bulky waste collection, take to a recycling center, or contact the retailer — many offer free collection when delivering a new appliance.",
+      "warning": "Fridges and freezers contain refrigerant gases that must be safely extracted.",
+      "tips": "Many councils offer free or low-cost bulky waste collections — check your local authority website."
+    },
+    {
+      "id": 28,
+      "keywords": ["tetra pak", "juice carton", "milk carton", "carton", "drink box"],
+      "name": "Cartons (Tetra Pak)",
+      "category": "recycle",
+      "icon": "🥤",
+      "instructions": "Rinse, flatten, and place in recycling. Most modern recycling facilities can now process Tetra Pak cartons.",
+      "warning": null,
+      "tips": "Leave the cap on — it helps the carton compress properly at the sorting facility."
+    },
+    {
+      "id": 29,
+      "keywords": ["wood", "timber", "plywood", "mdf", "wooden plank", "fence", "shed"],
+      "name": "Wood & Timber",
+      "category": "special",
+      "icon": "🪵",
+      "instructions": "Untreated wood can be composted or taken to a recycling center. Treated wood (MDF, painted, varnished) must go to a recycling center — not compost.",
+      "warning": "Treated and painted wood contains chemicals that contaminate compost.",
+      "tips": "Small pieces of untreated wood can go in your fireplace or fire pit."
+    },
+    {
+      "id": 30,
+      "keywords": ["carpet", "rug", "flooring", "vinyl", "lino", "laminate"],
+      "name": "Carpet & Flooring",
+      "category": "landfill",
+      "icon": "🏠",
+      "instructions": "Roll up and take to a recycling center or book a bulky waste collection. Some carpet recycling programs exist — search locally.",
+      "warning": null,
+      "tips": "Old carpet can be reused as insulation in sheds or garages before final disposal."
+    },
+    {
+      "id": 31,
+      "keywords": ["nappy", "diaper", "sanitary towel", "tampon", "sanitary pad", "feminine hygiene"],
+      "name": "Nappies & Sanitary Products",
+      "category": "landfill",
+      "icon": "🚼",
+      "instructions": "Wrap in a bag and place in general waste bin. These cannot be recycled or composted.",
+      "warning": "Never flush these items — they cause serious blockages in sewage systems.",
+      "tips": "Consider reusable cloth nappies or period products to significantly reduce waste."
+    },
+    {
+      "id": 32,
+      "keywords": ["needle", "syringe", "sharps", "lancet", "medical waste"],
+      "name": "Sharps & Medical Waste",
+      "category": "hazardous",
+      "icon": "💉",
+      "instructions": "Place in an approved sharps container and return to a pharmacy or HHW facility. NEVER place loose in any bin.",
+      "warning": "Loose sharps pose serious injury and infection risks to waste workers.",
+      "tips": "Pharmacies provide free sharps containers and will safely dispose of full ones."
+    },
+    {
+      "id": 33,
+      "keywords": ["mirror", "window glass", "broken glass", "ceramic", "pottery", "crockery", "plates", "cups"],
+      "name": "Mirrors, Ceramics & Broken Glass",
+      "category": "landfill",
+      "icon": "🪞",
+      "instructions": "Wrap carefully in newspaper and place in general waste. These cannot be recycled with normal glass.",
+      "warning": "Different glass types have different melting points — mixing them ruins recycled glass batches.",
+      "tips": "Donate intact mirrors and ceramics to charity shops or on Freecycle."
+    }
+  ],
+  "categories": {
+    "recycle": {
+      "label": "Recyclable",
+      "color": "#2E7D4F",
+      "bg": "#E8F5EE",
+      "icon": "♻️",
+      "description": "Place in your recycling bin"
+    },
+    "compost": {
+      "label": "Compostable",
+      "color": "#795548",
+      "bg": "#EFEBE9",
+      "icon": "🌱",
+      "description": "Place in organic/compost bin"
+    },
+    "hazardous": {
+      "label": "Hazardous Waste",
+      "color": "#C62828",
+      "bg": "#FFEBEE",
+      "icon": "⚠️",
+      "description": "Take to HHW facility"
+    },
+    "landfill": {
+      "label": "General Waste",
+      "color": "#546E7A",
+      "bg": "#ECEFF1",
+      "icon": "🗑️",
+      "description": "Place in general waste bin"
+    },
+    "ewaste": {
+      "label": "E-Waste",
+      "color": "#1565C0",
+      "bg": "#E3F2FD",
+      "icon": "💾",
+      "description": "Take to e-waste drop-off center"
+    },
+    "donate": {
+      "label": "Donate / Reuse",
+      "color": "#E65100",
+      "bg": "#FFF3E0",
+      "icon": "🤝",
+      "description": "Donate or find a reuse program"
+    },
+    "special": {
+      "label": "Special Collection",
+      "color": "#6A1B9A",
+      "bg": "#F3E5F5",
+      "icon": "🔖",
+      "description": "Requires special drop-off point"
+    }
+  },
+  "schedule": [
+    { "day": "Monday", "type": "Organic & Food Waste", "icon": "🌿", "color": "#795548", "notes": "Include food scraps, garden waste, and compostable materials" },
+    { "day": "Tuesday", "type": "No Collection", "icon": "—", "color": "#B0BEC5", "notes": "" },
+    { "day": "Wednesday", "type": "Recycling", "icon": "♻️", "color": "#2E7D4F", "notes": "Paper, cardboard, glass, metal cans, plastic bottles" },
+    { "day": "Thursday", "type": "No Collection", "icon": "—", "color": "#B0BEC5", "notes": "" },
+    { "day": "Friday", "type": "General Waste", "icon": "🗑️", "color": "#546E7A", "notes": "Non-recyclable items in your grey/black bin" },
+    { "day": "Saturday", "type": "No Collection", "icon": "—", "color": "#B0BEC5", "notes": "" },
+    { "day": "Sunday", "type": "No Collection", "icon": "—", "color": "#B0BEC5", "notes": "" }
+  ],
+  "dropoffs": [
+    {
+      "name": "GreenTech E-Waste Center",
+      "type": "ewaste",
+      "icon": "💾",
+      "address": "14 Innovation Park, Industrial Zone",
+      "hours": "Mon–Sat: 8:00 AM – 6:00 PM",
+      "accepts": ["Phones", "Laptops", "TVs", "Appliances", "Cables"],
+      "phone": "+1 (555) 234-5678",
+      "free": true
+    },
+    {
+      "name": "City Battery Drop-Off",
+      "type": "hazardous",
+      "icon": "⚡",
+      "address": "Central Civic Center, Bay 3",
+      "hours": "Mon–Fri: 9:00 AM – 5:00 PM",
+      "accepts": ["AA/AAA", "Lithium", "Car Batteries", "Button Cells"],
+      "phone": "+1 (555) 876-5432",
+      "free": true
+    },
+    {
+      "name": "HazMat Disposal Facility",
+      "type": "hazardous",
+      "icon": "☠️",
+      "address": "Zone 7, Western Industrial Estate",
+      "hours": "Tue & Thu: 8:00 AM – 4:00 PM | Sat: 8:00 AM – 2:00 PM",
+      "accepts": ["Paint", "Chemicals", "Medicines", "Oils", "Sharps"],
+      "phone": "+1 (555) 999-1234",
+      "free": true
+    },
+    {
+      "name": "EcoReuse Donation Hub",
+      "type": "donate",
+      "icon": "🤝",
+      "address": "22 Market Street, Downtown",
+      "hours": "Mon–Sun: 10:00 AM – 7:00 PM",
+      "accepts": ["Furniture", "Clothing", "Books", "Bicycles", "Electronics"],
+      "phone": "+1 (555) 321-0987",
+      "free": true
+    },
+    {
+      "name": "Green Compost Drop-Off",
+      "type": "compost",
+      "icon": "🌱",
+      "address": "City Botanical Gardens, North Gate",
+      "hours": "Wed & Sat: 7:00 AM – 1:00 PM",
+      "accepts": ["Food Scraps", "Garden Waste", "Paper Bags", "Wood Chips"],
+      "phone": "+1 (555) 654-3210",
+      "free": true
+    },
+    {
+      "name": "Textile & Clothing Recycle",
+      "type": "donate",
+      "icon": "👕",
+      "address": "50 Greenway Boulevard, Eastside",
+      "hours": "Mon–Sat: 9:00 AM – 6:00 PM",
+      "accepts": ["Clothing", "Shoes", "Bags", "Fabric", "Bedding"],
+      "phone": "+1 (555) 111-2222",
+      "free": true
+    }
+  ],
+  "tips": [
+    { "icon": "🛍️", "title": "Ditch Single-Use Plastic", "body": "Carry a reusable bag and water bottle. One person switching saves ~700 plastic bags per year." },
+    { "icon": "🥗", "title": "Compost Your Food Scraps", "body": "Up to 60% of household waste is organic. Composting turns it into nutrient-rich soil instead of methane in landfill." },
+    { "icon": "🔋", "title": "Recharge, Don't Replace", "body": "Rechargeable batteries can be used 1,000+ times, saving money and reducing hazardous waste drastically." },
+    { "icon": "🔁", "title": "Buy Secondhand First", "body": "Before buying new, check charity shops, Facebook Marketplace, or Freecycle. Extend the life of products already made." },
+    { "icon": "💧", "title": "Fix Leaks Immediately", "body": "A dripping tap wastes up to 15 litres of water per day. Fix leaks quickly to conserve this precious resource." },
+    { "icon": "📦", "title": "Choose Minimal Packaging", "body": "Opt for products with less packaging or packaging made from recycled materials to reduce waste at source." }
+  ],
+  "chatResponses": [
+    { "triggers": ["glass", "bottle", "jar"], "response": "Glass bottles and jars are recyclable! ♻️ Rinse them out and place in your recycling bin. Remove metal lids (recycle separately). Broken glass should be wrapped in newspaper and placed in general waste." },
+    { "triggers": ["plastic bag", "shopping bag", "carrier bag"], "response": "Plastic bags should NOT go in your recycling bin — they jam the machinery! 🚫 Return them to supermarket collection points instead. Better yet, switch to reusable bags." },
+    { "triggers": ["battery", "batteries"], "response": "Batteries are hazardous waste ⚡ — never put them in your regular bin. Drop them off at any electronics store collection point or the City Battery Drop-Off at the Civic Center. It's free!" },
+    { "triggers": ["food", "leftovers", "compost"], "response": "Food scraps are perfect for composting! 🌱 Use your green bin or home compost heap. Organic waste collected on Mondays in our city. Avoid composting meat or dairy in home bins." },
+    { "triggers": ["phone", "mobile", "laptop", "computer", "electronics"], "response": "Electronics are e-waste 💾 and must go to a certified e-waste facility. GreenTech E-Waste Center is open Mon–Sat. Wipe your data before dropping off. Many manufacturers also offer free take-back programs." },
+    { "triggers": ["paint"], "response": "Paint is hazardous waste 🎨! Take it to the HazMat Disposal Facility. Dried latex paint can go in general trash. Never pour paint down drains — it contaminates water supplies." },
+    { "triggers": ["medicine", "medication", "pills", "drugs"], "response": "Return old medicines to any pharmacy 💊 — they'll dispose of them safely for free. Never flush medications down the toilet as they damage aquatic ecosystems." },
+    { "triggers": ["clothes", "clothing", "shirt", "shoes", "fashion"], "response": "Donate wearable clothes to charity shops or the Textile & Clothing Recycle center 👕. Even torn or unusable fabric can be recycled into insulation or rags — never landfill textiles!" },
+    { "triggers": ["oil", "cooking oil", "motor oil"], "response": "Never pour oil down the drain! 🛢️ Cooking oil: seal in a container and take to a recycling center. Motor oil: auto parts stores accept it free of charge. 1 liter of oil can contaminate 1 million liters of water." },
+    { "triggers": ["hello", "hi", "hey", "help"], "response": "Hello! 👋 I'm GarbageMap Assistant. Ask me about any waste item and I'll tell you how to dispose of it correctly. Try asking: 'Where do I throw batteries?' or 'Can I recycle plastic bags?'" },
+    { "triggers": ["schedule", "collection", "pickup", "when"], "response": "Here's our collection schedule 📅:\n• Monday: Organic / Food Waste\n• Wednesday: Recycling (paper, glass, metal, plastic)\n• Friday: General Waste\nPlace bins out by 7am on collection day!" },
+    { "triggers": ["drop", "dropoff", "center", "facility", "where to take"], "response": "We have several drop-off centers 📍:\n• GreenTech E-Waste Center (electronics)\n• City Battery Drop-Off (batteries)\n• HazMat Facility (chemicals, paint, medicines)\n• EcoReuse Hub (donations)\nAll are free to use! Check the Drop-off Locations section for details." }
+  ]
+}

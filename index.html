@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GarbageMap – Local Waste & Recycling Guide</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">🗺️</span>
+        <span class="logo-text">Garbage<span class="accent">Map</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#search-section">Search</a></li>
+        <li><a href="#schedule-section">Schedule</a></li>
+        <li><a href="#dropoff-section">Drop-offs</a></li>
+        <li><a href="#tips-section">Eco Tips</a></li>
+        <li><a href="#chat-section" class="nav-cta">Ask GarbageMap</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#search-section">Search</a>
+      <a href="#schedule-section">Schedule</a>
+      <a href="#dropoff-section">Drop-offs</a>
+      <a href="#tips-section">Eco Tips</a>
+      <a href="#chat-section">Ask GarbageMap</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🌍 Serving Greenville City · Free to use</div>
+      <h1 class="hero-title">Waste less.<br/>Recycle right.</h1>
+      <p class="hero-sub">Type any item and instantly find out exactly how to dispose of it, where to drop it off, and when your pickup is.</p>
+      <div class="hero-search-wrap">
+        <div class="search-bar" id="hero-search-bar">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="hero-search-input" placeholder="Try 'battery', 'paint', or 'plastic bag'…" autocomplete="off" />
+          <button class="search-btn" id="hero-search-btn">Search</button>
+        </div>
+        <div class="quick-tags">
+          <span class="quick-tag" data-query="battery">⚡ Battery</span>
+          <span class="quick-tag" data-query="glass">🍾 Glass</span>
+          <span class="quick-tag" data-query="food waste">🥦 Food Waste</span>
+          <span class="quick-tag" data-query="phone">📱 Phone</span>
+          <span class="quick-tag" data-query="paint">🎨 Paint</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><strong>33+</strong><span>Items in database</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>6</strong><span>Drop-off centers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><strong>3×</strong><span>Weekly pickups</span></div>
+    </div>
+  </header>
+
+  <!-- SEARCH RESULTS (hidden by default) -->
+  <section class="search-results-section" id="search-results-section" style="display:none;">
+    <div class="container">
+      <div class="results-header">
+        <h2>Results for "<span id="results-query-label"></span>"</h2>
+        <button class="clear-results-btn" id="clear-results-btn">✕ Clear</button>
+      </div>
+      <div class="results-grid" id="results-grid"></div>
+      <div class="no-results" id="no-results" style="display:none;">
+        <div class="no-results-icon">🤔</div>
+        <h3>Item not found</h3>
+        <p>We couldn't find "<span id="no-results-label"></span>" in our database. Try a different keyword, or <a href="#chat-section">ask our chatbot</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN SEARCH SECTION -->
+  <section class="section" id="search-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Item Lookup</div>
+        <h2 class="section-title">What are you trying to throw away?</h2>
+        <p class="section-sub">Our database covers 33+ common waste items with accurate disposal instructions for Greenville City.</p>
+      </div>
+      <div class="search-bar standalone" id="main-search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="main-search-input" placeholder="Search any waste item…" autocomplete="off" />
+        <button class="search-btn" id="main-search-btn">Search</button>
+      </div>
+      <div class="category-legend">
+        <div class="legend-item" data-cat="recycle"><span class="legend-dot" style="background:#2E7D4F"></span>Recycle</div>
+        <div class="legend-item" data-cat="compost"><span class="legend-dot" style="background:#795548"></span>Compost</div>
+        <div class="legend-item" data-cat="hazardous"><span class="legend-dot" style="background:#C62828"></span>Hazardous</div>
+        <div class="legend-item" data-cat="landfill"><span class="legend-dot" style="background:#546E7A"></span>General</div>
+        <div class="legend-item" data-cat="ewaste"><span class="legend-dot" style="background:#1565C0"></span>E-Waste</div>
+        <div class="legend-item" data-cat="donate"><span class="legend-dot" style="background:#E65100"></span>Donate</div>
+        <div class="legend-item" data-cat="special"><span class="legend-dot" style="background:#6A1B9A"></span>Special</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE SECTION -->
+  <section class="section section-alt" id="schedule-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">📅 Collection Schedule</div>
+        <h2 class="section-title">When is your pickup?</h2>
+        <p class="section-sub">Greenville City's weekly waste collection schedule. Place bins out by 7:00 AM on collection day.</p>
+      </div>
+      <div class="schedule-grid" id="schedule-grid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="schedule-note">
+        <span>📣</span> Public holidays may affect collection — check the <a href="#">City Council website</a> for updates.
+      </div>
+    </div>
+  </section>
+
+  <!-- DROPOFF SECTION -->
+  <section class="section" id="dropoff-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">📍 Drop-off Locations</div>
+        <h2 class="section-title">Where to take special waste</h2>
+        <p class="section-sub">These free facilities accept items that can't go in your regular bins. All locations are within Greenville City.</p>
+      </div>
+      <div class="dropoff-grid" id="dropoff-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TIPS SECTION -->
+  <section class="section section-alt" id="tips-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">🌿 Eco Tips</div>
+        <h2 class="section-title">Small habits, big impact</h2>
+        <p class="section-sub">Simple lifestyle changes that reduce your waste footprint dramatically.</p>
+      </div>
+      <div class="tips-grid" id="tips-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAT SECTION -->
+  <section class="section" id="chat-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">💬 Ask GarbageMap</div>
+        <h2 class="section-title">Got a question? Just ask.</h2>
+        <p class="section-sub">Our local waste guide answers common questions instantly. Type naturally — no need for exact keywords.</p>
+      </div>
+      <div class="chat-wrapper">
+        <div class="chat-window" id="chat-window">
+          <div class="chat-msg bot">
+            <div class="chat-avatar">🗺️</div>
+            <div class="chat-bubble">
+              <p>Hi! I'm your GarbageMap assistant. Ask me anything about waste disposal in Greenville City!</p>
+              <p>Try: <em>"Where do I throw glass?"</em> or <em>"Can I recycle plastic bags?"</em></p>
+            </div>
+          </div>
+        </div>
+        <div class="chat-input-row">
+          <input type="text" id="chat-input" placeholder="Ask a waste disposal question…" autocomplete="off" />
+          <button class="chat-send-btn" id="chat-send-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </div>
+        <div class="chat-suggestions">
+          <button class="chat-suggestion" data-msg="Where do I throw glass?">🍾 Where do I throw glass?</button>
+          <button class="chat-suggestion" data-msg="Can I recycle plastic bags?">🛍️ Can I recycle plastic bags?</button>
+          <button class="chat-suggestion" data-msg="What's the collection schedule?">📅 What's the schedule?</button>
+          <button class="chat-suggestion" data-msg="Where to take old batteries?">⚡ Where to take batteries?</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">🗺️ Garbage<span class="accent">Map</span></div>
+          <p>Helping Greenville City residents dispose of waste correctly since 2024.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Navigate</h4>
+            <a href="#search-section">Item Search</a>
+            <a href="#schedule-section">Schedule</a>
+            <a href="#dropoff-section">Drop-offs</a>
+            <a href="#tips-section">Eco Tips</a>
+          </div>
+          <div class="footer-col">
+            <h4>Categories</h4>
+            <a href="#">♻️ Recycle</a>
+            <a href="#">🌱 Compost</a>
+            <a href="#">⚠️ Hazardous</a>
+            <a href="#">💾 E-Waste</a>
+          </div>
+          <div class="footer-col">
+            <h4>City Resources</h4>
+            <a href="#">Greenville City Council</a>
+            <a href="#">Waste Services Portal</a>
+            <a href="#">Report a Miss</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 GarbageMap · Built for Greenville City · Not affiliated with city government · Data may vary</p>
+        <p class="footer-eco">🌍 Made with love for a cleaner planet</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ITEM DETAIL MODAL -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
